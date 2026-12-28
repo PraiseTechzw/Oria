@@ -1,9 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <full-backup-content>
-    <!-- Exclude private local database (prayer journals, notes, highlights) and App Check debug store from cloud backups -->
+    <!--
+      ORIA Auto-Backup Rules (Android Auto Backup / Google Drive)
+
+      User settings and preferences are backed up so theme, font, reading
+      preferences, and app lock state restore on a new device.
+
+      The Room database (scripture, notes, highlights, bookmarks) is
+      intentionally EXCLUDED from Google Drive backup for privacy and
+      consistency. Users restore their study data via:
+        - JSON Export / Restore (in-app, under Profile > Settings)
+        - Optional Google Sign-In cloud sync (Firestore)
+
+      Firebase App Check debug store is excluded (debug-only, device-specific).
+    -->
     <exclude domain="database" path="oria_scripture.db" />
     <exclude domain="database" path="oria_scripture.db-wal" />
     <exclude domain="database" path="oria_scripture.db-shm" />
     <exclude domain="database" path="oria_scripture.db-journal" />
     <exclude domain="sharedpref" path="com.google.firebase.appcheck.debug.store" />
+
+    <!-- Back up user preferences (theme, fonts, reading settings, app lock) -->
+    <include domain="sharedpref" path="*" />
 </full-backup-content>

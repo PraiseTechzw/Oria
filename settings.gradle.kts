@@ -25,3 +25,4 @@ dependencyResolutionManagement {
 rootProject.name = "ORIA"
 
 include(":app")
+include(":wear")

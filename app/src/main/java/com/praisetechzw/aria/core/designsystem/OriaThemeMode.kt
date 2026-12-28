@@ -24,6 +24,11 @@ enum class OriaThemeMode(
         storageKey = "amoled",
         displayName = "AMOLED",
         subtitle = "Pure black sanctuary"
+    ),
+    DYNAMIC(
+        storageKey = "dynamic",
+        displayName = "Dynamic",
+        subtitle = "Material You wallpaper colors"
     );
 
     val isLightSurface: Boolean

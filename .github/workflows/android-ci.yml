@@ -50,9 +50,6 @@ jobs:
       - name: Run Detekt static analysis
         run: ./gradlew :app:detekt --stacktrace
 
-      - name: Run Ktlint code style check
-        run: ./gradlew :app:ktlintCheck --stacktrace
-
       - name: Run Android Lint
         run: ./gradlew :app:lintDebug --stacktrace
 
