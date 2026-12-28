@@ -75,7 +75,7 @@ See [RELEASING.md](RELEASING.md) for signing secrets, tagging, and local APK/AAB
 ## Project Structure
 
 ```text
-app/src/main/java/com/example/
+app/src/main/java/com/praisetechzw/aria/
 ├── core/
 │   ├── components/     # Neumorphic controls, Scripture cards, VerseTile, floating pill nav
 │   ├── designsystem/   # Theme, color palettes, typography, elevation & neumorphic modifiers

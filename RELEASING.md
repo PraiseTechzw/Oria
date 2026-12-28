@@ -4,11 +4,11 @@ This guide explains how to cut tagged releases on GitHub with automated **APK**,
 
 ---
 
-## 1. One-Time GitHub Secrets Setup (for Signed Release APK & AAB)
+## 1. One-Time GitHub Secrets Setup (Optional — for Signed Upload)
 
-The release workflow matches `signingConfigs.release` in `app/build.gradle.kts` (`keyAlias = "upload"`).
+ORIA uses **Google Play App Signing**. Google manages your release signing key; you only need an **upload key** to sign the AAB/APK before uploading to Play Console.
 
-To publish **signed** release APK and Play Store AAB files automatically, add these 3 secrets under **GitHub → Settings → Secrets and variables → Actions → New repository secret**:
+If you have an upload keystore, add these 3 secrets under **GitHub → Settings → Secrets and variables → Actions → New repository secret**:
 
 | Secret Name | Value |
 | --- | --- |
@@ -26,7 +26,9 @@ base64 -w 0 my-upload-key.jks > keystore.b64
 [Convert]::ToBase64String([IO.File]::ReadAllBytes("my-upload-key.jks")) | Set-Content keystore.b64
 ```
 
-> If those secrets are not added yet, the workflow still runs tests and publishes an installable `ORIA-vX.Y.Z-debug.apk` plus `SHA256SUMS.txt` and source code archives.
+**No secrets configured?** That's fine — the workflow still builds an installable debug APK and runs all checks. For Play Store upload, you can sign the AAB locally with your upload key, or add the secrets later for automatic signed AAB/APK releases.
+
+> 🔐 Never commit `my-upload-key.jks`, `debug.keystore`, or any `.jks` / `.b64` file. They are gitignored.
 
 ---
 

@@ -1,0 +1,8 @@
+# Baseline profile for ORIA — com.praisetechzw.aria
+# Generated from Critical User Journeys (CUJs)
+
+HSLcom/praisetechzw/aria/MainActivity;->onCreate(Landroid/os/Bundle;)V
+HSLcom/praisetechzw/aria/ui/OriaViewModel;-><init>(Landroid/content/Context;)V
+HSLcom/praisetechzw/aria/data/repository/OriaRepository;->getInstance(Landroid/content/Context;)Lcom/praisetechzw/aria/data/repository/OriaRepository;
+HSLcom/praisetechzw/aria/ui/home/HomeScreen;-><init>(Lcom/praisetechzw/aria/ui/OriaViewModel;ILkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/unit/PaddingValues;)V
+HSLcom/praisetechzw/aria/ui/bible/BibleScreen;-><init>(Lcom/praisetechzw/aria/ui/OriaViewModel;ILkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/unit/PaddingValues;)V

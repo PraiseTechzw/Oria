@@ -9,8 +9,8 @@
         <intent
             android:action="android.intent.action.VIEW"
             android:data="oria://bible/JHN/3/16"
-            android:targetPackage="com.aistudio.oria.krmvxq"
-            android:targetClass="com.example.MainActivity" />
+            android:targetPackage="com.praisetechzw.aria"
+            android:targetClass="com.praisetechzw.aria.MainActivity" />
     </shortcut>
     <shortcut
         android:shortcutId="daily_plans"
@@ -21,8 +21,8 @@
         <intent
             android:action="android.intent.action.VIEW"
             android:data="oria://study/plans"
-            android:targetPackage="com.aistudio.oria.krmvxq"
-            android:targetClass="com.example.MainActivity" />
+            android:targetPackage="com.praisetechzw.aria"
+            android:targetClass="com.praisetechzw.aria.MainActivity" />
     </shortcut>
     <shortcut
         android:shortcutId="memory_verses"
@@ -33,8 +33,8 @@
         <intent
             android:action="android.intent.action.VIEW"
             android:data="oria://study/memory"
-            android:targetPackage="com.aistudio.oria.krmvxq"
-            android:targetClass="com.example.MainActivity" />
+            android:targetPackage="com.praisetechzw.aria"
+            android:targetClass="com.praisetechzw.aria.MainActivity" />
     </shortcut>
     <shortcut
         android:shortcutId="world_explorer"
@@ -45,7 +45,7 @@
         <intent
             android:action="android.intent.action.VIEW"
             android:data="oria://study/world"
-            android:targetPackage="com.aistudio.oria.krmvxq"
-            android:targetClass="com.example.MainActivity" />
+            android:targetPackage="com.praisetechzw.aria"
+            android:targetClass="com.praisetechzw.aria.MainActivity" />
     </shortcut>
 </shortcuts>
