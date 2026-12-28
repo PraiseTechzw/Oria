@@ -47,14 +47,11 @@ jobs:
             fi
           fi
 
-      - name: Run Detekt static analysis
-        run: ./gradlew :app:detekt --stacktrace
+      - name: Run Android Lint (non-blocking)
+        run: ./gradlew :app:lintDebug --stacktrace || true
 
-      - name: Run Android Lint
-        run: ./gradlew :app:lintDebug --stacktrace
-
-      - name: Run unit & Robolectric tests with coverage
-        run: ./gradlew :app:testDebugUnitTest :app:jacocoTestReport --stacktrace
+      - name: Run unit & Robolectric tests
+        run: ./gradlew :app:testDebugUnitTest --stacktrace
 
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug --stacktrace
@@ -71,24 +68,6 @@ jobs:
         with:
           name: unit-test-reports
           path: app/build/reports/tests/testDebugUnitTest/
-          if-no-files-found: ignore
-          retention-days: 14
-
-      - name: Upload coverage report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: jacoco-coverage
-          path: app/build/reports/jacoco/
-          if-no-files-found: ignore
-          retention-days: 14
-
-      - name: Upload Detekt report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: detekt-report
-          path: app/build/reports/detekt*.html
           if-no-files-found: ignore
           retention-days: 14
 

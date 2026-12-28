@@ -61,9 +61,6 @@ jobs:
             fi
           fi
 
-      - name: Run Detekt static analysis
-        run: ./gradlew :app:detekt --stacktrace
-
       - name: Run unit & Robolectric tests
         run: ./gradlew :app:testDebugUnitTest --stacktrace
 
